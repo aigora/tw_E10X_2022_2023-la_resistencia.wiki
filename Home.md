@@ -5,7 +5,7 @@ Nuestro trabajo tiene como objetivo general recoger datos de un archivo csv y re
 
 **Ejecución**
 Al ejecutar el programa lo primero que se encontrara será un menú principal con 4 opciones, siendo la primera un buscador de datos, la segunda 4 cálculos estadísticos, la tercera ordenación de datos y por ultimo se permite elegir una opción que finaliza el programa. Al escoger alguna de las opciones se abrirá un menú secundario destinado a esa opción.
-![Captura de pantalla 2023-06-29 101647](https://github.com/aigora/tw_E10X_2022_2023-la_resistencia/assets/130782414/ff57b3cd-77b7-4683-9f90-fb4df01b19dc)
+![Captura de pantalla 2023-06-29 101647](https://github.com/aigora/tw_E10X_2022_2023-la_resistencia/assets/130782414/70b7ac10-06b5-468f-b45c-97999ba0edd4)
 _Buscador de datos_
 Al elegir el buscador, al usuario se le da la opción de poder escoger de entre todas las diferentes energías. Después se pregunta al usuario la posición del dato que quiere elegir, se puede elegir entre 1 y 24 ya que son 2 años.(por ejemplo si el usuario introduce 5 será la potencia generada en mayo 2021 y si elige el 13 será enero de 2022) El dato aparecerá en pantalla.
 _Cálculos estadísticos_
