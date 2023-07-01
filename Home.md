@@ -25,7 +25,8 @@ _Ordenación de datos_
 En la tercera opción, el usuario escoge el tipo de energía que quiera ordenar, el año y la forma de ordenación(De mayor a menor o viceversa).
 ![Captura de pantalla 2023-07-01 111345](https://github.com/aigora/tw_E10X_2022_2023-la_resistencia/assets/130782414/969893e6-5384-4808-bf39-55e5ce8a1fbb)
 
-
+_Comparación de datos_
+En la cuarta opción, se comparan los datos de dos generaciones diferentes.
 ![Captura de pantalla 2023-07-01 111415](https://github.com/aigora/tw_E10X_2022_2023-la_resistencia/assets/130782414/cbb2ad5c-991f-4063-a5b0-1a4d2b3e8cc2)
 
 Tras cada resultado bien obtenido el programa vuelve al menú secundario en el que estaba para preguntarle otra vez lo mismo, por eso mismo hemos añadido una opción para volver al menú principal si el usuario lo desea. También es importante enunciar que cada vez que un error es cometido por el usuario al elegir una opción(introduce una letra o símbolo o introduce un numero equivocado) se volverá al menú secundario en el que estaba trabajando y se le avisa de este error.
